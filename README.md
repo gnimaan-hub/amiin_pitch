@@ -1,8 +1,11 @@
 # amiin_pitch
 
-Infographie animée d'Amiin pour les présentations.
+Présentation animée d'Amiin.
 
-- Ouvrir `index.html` (ou l'adresse Vercel).
-- Flèche droite, espace, Entrée ou clic sur le bouton rond : dézoom vers « Amiin aujourd'hui ».
-- Flèche gauche : retour au besoin de départ.
+1. Le besoin de départ : le cercle Expert Djibouti seul.
+2. Amiin aujourd'hui : dézoom sur les trois univers.
+3. Le modèle économique.
+
+- Flèche droite, espace, Entrée ou bouton rond de droite : étape suivante.
+- Flèche gauche ou bouton rond de gauche : étape précédente.
 - Touche F : plein écran.
